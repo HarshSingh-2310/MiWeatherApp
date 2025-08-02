@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Creative Weather App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <h1 class="title">🌤 Weather App</h1>
+
+    <div class="controls">
+      <input type="text" id="city-input" placeholder="Enter city name...">
+      <button id="search-btn" class="icon-btn" title="Search">
+        <i class="fas fa-search"></i>
+      </button>
+      <button id="geo-btn" class="icon-btn" title="Use my location">
+        <i class="fas fa-crosshairs"></i>
+      </button>
+    </div>
+
+    <div class="theme-toggle">
+      <label class="switch">
+        <input type="checkbox" id="theme-toggle">
+        <span class="slider"></span>
+      </label>
+      <span class="theme-label">Dark Mode</span>
+    </div>
+
+    <div id="weatherCard" class="weather-card hidden">
+      <h2 id="city-name"></h2>
+      <h3 id="temp"></h3>
+      <p id="description"></p>
+      <div class="extra-info">
+        <p><i class="fas fa-tint"></i> Humidity: <span id="humidity"></span>%</p>
+        <p><i class="fas fa-wind"></i> Wind: <span id="wind"></span> m/s</p>
+      </div>
+      <img id="weather-icon" src="" alt="Weather Icon">
+    </div>
+
+    <div id="errorMsg" class="error-msg hidden"></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
