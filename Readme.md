@@ -17,18 +17,13 @@ A beautifully designed weather application built using HTML, CSS, and JavaScript
 
 ## 🌐 Tech Used
 
-- Vanilla HTML, CSS, JavaScript
+- HTML, CSS, JavaScript
 - Google Fonts (`Poppins`)
 - Font Awesome Icons
 - OpenWeatherMap API
 
----
 
-## 🚀 Setup Instructions
 
-1. **Download or clone** the repository
-2. Create a free account at [https://openweathermap.org/](https://openweathermap.org/)  
-3. Copy your API key
-4. Open `script.js` and replace:
-   ```js
-   const apiKey = 'YOUR_API_KEY_HERE';
+
+  
+
